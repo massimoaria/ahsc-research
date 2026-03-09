@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Data Description – AHRV</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-fc539113232677d296c547e50173fa21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<!-- banner.html -->
+<style>
+  .scik-banner {
+    background-color: #3A64AA;
+    padding: 0.5rem 0;
+    text-align: center;
+  }
+
+  .scik-banner img {
+    height: 100px; /* ← regola qui la dimensione dell'immagine */
+    width: auto;
+    display: inline-block;
+  }
+</style>
+
+</head><body class="nav-fixed quarto-light"><div class="scik-banner">
+  <img src="www/BannerPNRRFII.png" alt="SciK-Health Banner">
+</div>
+
+
+<link rel="stylesheet" href="styles.css">
+
+
+
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">AHRV</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./theProject.html"> 
+<span class="menu-text">The Project</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./team.html"> 
+<span class="menu-text">Research Team</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research-metrics" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research Metrics</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research-metrics">    
+        <li>
+    <a class="dropdown-item" href="./sources.html">
+ <span class="dropdown-text">Sources</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./performance.html">
+ <span class="dropdown-text">Performance Indicators</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./rdaisy.html">
+ <span class="dropdown-text">R-daisy</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-data-repository" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Data repository</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-data-repository">    
+        <li>
+    <a class="dropdown-item" href="./description.html">
+ <span class="dropdown-text">Data Description</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./datastructure.html">
+ <span class="dropdown-text">Data Structure</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./data.html">
+ <span class="dropdown-text">AHC data</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-references--products" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">References &amp; Products</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-references--products">    
+        <li>
+    <a class="dropdown-item" href="./references.html">
+ <span class="dropdown-text">Project References</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publications.html">
+ <span class="dropdown-text">Publications</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./conferences.html">
+ <span class="dropdown-text">Conferences</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./workshops.html">
+ <span class="dropdown-text">Workshops &amp; Team Meetings</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#bibliometric-dimension" id="toc-bibliometric-dimension" class="nav-link" data-scroll-target="#bibliometric-dimension">📊 Bibliometric Dimension</a>
+  <ul class="collapse">
+  <li><a href="#productivity" id="toc-productivity" class="nav-link" data-scroll-target="#productivity">🔹 Productivity</a></li>
+  <li><a href="#impact" id="toc-impact" class="nav-link" data-scroll-target="#impact">🔹 Impact</a></li>
+  <li><a href="#collaboration" id="toc-collaboration" class="nav-link" data-scroll-target="#collaboration">🔹 Collaboration</a></li>
+  <li><a href="#talent" id="toc-talent" class="nav-link" data-scroll-target="#talent">🔹 Talent</a></li>
+  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">🔹 Topics</a></li>
+  </ul></li>
+  <li><a href="#altmetrics-social-digital-attention" id="toc-altmetrics-social-digital-attention" class="nav-link" data-scroll-target="#altmetrics-social-digital-attention">📣 Altmetrics: Social &amp; Digital Attention</a></li>
+  <li><a href="#industrial-impact-research-innovation" id="toc-industrial-impact-research-innovation" class="nav-link" data-scroll-target="#industrial-impact-research-innovation">💡 Industrial Impact &amp; Research Innovation</a></li>
+  <li><a href="#clinical-research-activity" id="toc-clinical-research-activity" class="nav-link" data-scroll-target="#clinical-research-activity">🧪 Clinical Research Activity</a>
+  <ul class="collapse">
+  <li><a href="#clinical-trials" id="toc-clinical-trials" class="nav-link" data-scroll-target="#clinical-trials">🔹 Clinical Trials</a></li>
+  <li><a href="#datasets" id="toc-datasets" class="nav-link" data-scroll-target="#datasets">🔹 Datasets</a></li>
+  </ul></li>
+  <li><a href="#funding-and-grants" id="toc-funding-and-grants" class="nav-link" data-scroll-target="#funding-and-grants">💶 Funding and Grants</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Data Description</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>The table below provides an overview of the scientific production retrieved for Italian Academic Health Science Centres (AHSCs) from the <strong>OpenAlex</strong> and <strong>Dimensions</strong> databases. It summarizes the number and percentage of outputs across five categories: publications, clinical trials, grants, patents, and datasets, grouped by AHSC type.</p>
+<div class="table-custom" style="font-size: 0.85rem; text-align: left; margin: auto; width: 100%;">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 23%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>AHSC</th>
+<th>OpenAlex</th>
+<th>Dimensions</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Publications</td>
+<td>Altmetric</td>
+<td>Patents</td>
+</tr>
+<tr class="even">
+<td>N (%)</td>
+<td>N (%)</td>
+<td>N (%)</td>
+</tr>
+<tr class="odd">
+<td>AOU</td>
+<td>60819 (26.54)</td>
+<td>17954 (24.26)</td>
+</tr>
+<tr class="even">
+<td>AOU_SSN</td>
+<td>30151 (13.16)</td>
+<td>8895 (12.02)</td>
+</tr>
+<tr class="odd">
+<td>IRCCS</td>
+<td>138179 (60.30)</td>
+<td>47156 (63.72)</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>229149</strong></td>
+<td><strong>74005</strong></td>
+</tr>
+</tbody>
+</table>
+<!-- <p style="font-size: 0.85rem;"><em>Research output by AHC type from OpenAlex and Dimensions databases</em></p> -->
+</div>
+<p>This section provides detailed metadata documentation for the variables used in the SciK-Health project datasets. Each block corresponds to a thematic group of indicators derived from OpenAlex and other integrated sources. The indicators are designed to support reproducible and comparative research on Italian AHSCs. They are measured by <code>AHC</code> (the short name of the hospital/university institution) and <code>PY</code> (Publication Year).</p>
+<hr>
+</section>
+<section id="bibliometric-dimension" class="level2">
+<h2 class="anchored" data-anchor-id="bibliometric-dimension">📊 Bibliometric Dimension</h2>
+<p>These indicators describe the scientific production volume, authorship patterns, and collaboration dynamics of AHSCs.<br>
+They are primarily computed using publication metadata from OpenAlex and enriched with journal quality metrics from SCOPUS.</p>
+<section id="productivity" class="level3">
+<h3 class="anchored" data-anchor-id="productivity">🔹 Productivity</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>nTotDoc</code></td>
+<td>Total number of documents/articles published in the year</td>
+</tr>
+<tr class="even">
+<td><code>meanAUPerArt</code></td>
+<td>Average number of authors per article</td>
+</tr>
+<tr class="odd">
+<td><code>meanAU_IN_PerArt</code></td>
+<td>Average number of internal authors (<code>AU_IN</code>) per article</td>
+</tr>
+<tr class="even">
+<td><code>meanArtWith_AU_IN_FIRST</code></td>
+<td>Average number of articles per internal author as first author</td>
+</tr>
+<tr class="odd">
+<td><code>meanArtWith_AU_IN_LAST</code></td>
+<td>Average number of articles per internal author as last author</td>
+</tr>
+<tr class="even">
+<td><code>meanArtWith_AU_IN_CORR</code></td>
+<td>Average number of articles per internal author as corresponding author</td>
+</tr>
+<tr class="odd">
+<td><code>mean_articles_per_internal_author</code></td>
+<td>Average number of authored articles per internal author</td>
+</tr>
+<tr class="even">
+<td><code>mean_articles_per_internal_first_author</code></td>
+<td>Average number of first-authored articles per internal author</td>
+</tr>
+<tr class="odd">
+<td><code>mean_articles_per_internal_last_author</code></td>
+<td>Average number of last-authored articles per internal author</td>
+</tr>
+<tr class="even">
+<td><code>mean_articles_per_internal_corresponding_author</code></td>
+<td>Average number of corresponding-authored articles per internal author</td>
+</tr>
+<tr class="odd">
+<td><code>ArtOA</code></td>
+<td>Percentage of Open Access articles</td>
+</tr>
+<tr class="even">
+<td><code>singleAuArt</code></td>
+<td>Number of single-author articles</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="impact" class="level3">
+<h3 class="anchored" data-anchor-id="impact">🔹 Impact</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Q1_nSJR</code></td>
+<td>Number of articles published in Q1 journals (quartile 1) according to SJR<strong>*</strong></td>
+</tr>
+<tr class="even">
+<td><code>Q2_nSJR</code></td>
+<td>Number of articles published in Q2 journals according to SJR</td>
+</tr>
+<tr class="odd">
+<td><code>Q3_nSJR</code></td>
+<td>Number of articles published in Q3 journals according to SJR</td>
+</tr>
+<tr class="even">
+<td><code>Q4_nSJR</code></td>
+<td>Number of articles published in Q4 journals according to SJR</td>
+</tr>
+<tr class="odd">
+<td><code>Q1_percSJR</code></td>
+<td>Percentage of articles published in Q1 journals</td>
+</tr>
+<tr class="even">
+<td><code>Q2_percSJR</code></td>
+<td>Percentage of articles published in Q2 journals</td>
+</tr>
+<tr class="odd">
+<td><code>Q3_percSJR</code></td>
+<td>Percentage of articles published in Q3 journals</td>
+</tr>
+<tr class="even">
+<td><code>Q4_percSJR</code></td>
+<td>Percentage of articles published in Q4 journals</td>
+</tr>
+<tr class="odd">
+<td><code>meanTCperArt</code></td>
+<td>Average number of citations per article</td>
+</tr>
+<tr class="even">
+<td><code>mean_NTC</code></td>
+<td>Average Normalized Total Citations (NTC) per institution and year<strong>**</strong></td>
+</tr>
+<tr class="odd">
+<td><code>meanCitationTrend</code></td>
+<td>Average citation trend over time<strong>***</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>*</strong> Indicator based on data from SCOPUS. Journals assigned to multiple subject categories were selected based on the best percentile.<br>
+<strong>**</strong> Measures the average citation performance of an institution’s publications in a given year, normalized to the global average citation rate for that year. Enables cross-institution comparison.<br>
+<strong>***</strong> Citation trend is a metric assigned to articles by OpenAlex starting from 2012.</p>
+</section>
+<section id="collaboration" class="level3">
+<h3 class="anchored" data-anchor-id="collaboration">🔹 Collaboration</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>InternCoauthorship</code></td>
+<td>Percentage of articles with international co-authors</td>
+</tr>
+<tr class="even">
+<td><code>AffCoauthorship</code></td>
+<td>Percentage of articles with co-authors affiliated with different institutions</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="talent" class="level3">
+<h3 class="anchored" data-anchor-id="talent">🔹 Talent</h3>
+<p>These indicators focus on the concentration and distribution of scientific contributions across internal and external authors.<br>
+They provide insights into the presence of high-performing individuals, institutional equity, and authorship leadership roles.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>GC_AUIN_wFractional</code></td>
+<td>Gini concentration index (fractional) on internal authors*</td>
+</tr>
+<tr class="even">
+<td><code>GC_AUIN_FIRSTname</code></td>
+<td>Gini concentration index on internal authors in first position (first name)**</td>
+</tr>
+<tr class="odd">
+<td><code>GC_AUIN_LASTname</code></td>
+<td>Gini concentration index on internal authors in last position**</td>
+</tr>
+<tr class="even">
+<td><code>GC_AUIN_CORRESP</code></td>
+<td>Gini concentration index on internal corresponding authors**</td>
+</tr>
+<tr class="odd">
+<td><code>top_AU</code></td>
+<td>Most frequent authors (internal and external) (names, <code>_freq</code>: frequencies)</td>
+</tr>
+<tr class="even">
+<td><code>top_AU_wFract</code></td>
+<td>Most frequent authors (internal and external) by fractional frequency</td>
+</tr>
+<tr class="odd">
+<td><code>top_AU_freq_wFract</code></td>
+<td>Fractional frequencies associated with each author in <code>top_AU_wFract</code></td>
+</tr>
+<tr class="even">
+<td><code>top_AUIN</code></td>
+<td>Most frequent internal authors (names, <code>_freq</code>: frequencies)</td>
+</tr>
+<tr class="odd">
+<td><code>top_AUIN_wFract</code></td>
+<td>Most frequent internal authors by fractional frequency</td>
+</tr>
+<tr class="even">
+<td><code>top_AUIN_freq_wFract</code></td>
+<td>Fractional frequencies associated with each internal author in <code>top_AUIN_wFract</code></td>
+</tr>
+<tr class="odd">
+<td><code>topAUbyCit</code></td>
+<td>Most cited (internal and external) authors (names; <code>_TC</code> total citations value)</td>
+</tr>
+<tr class="even">
+<td><code>topAUINbyCit</code></td>
+<td>Most cited internal authors (names; <code>_TC</code> total citations value)</td>
+</tr>
+<tr class="odd">
+<td><code>topAUINbyCit_norm_byYear</code></td>
+<td>Most cited internal authors by normalized citations per year***</td>
+</tr>
+<tr class="even">
+<td><code>topAUINbyCit_TC_norm_byYear</code></td>
+<td>Normalized citations associated with most cited internal authors in <code>topAUINbyCit_norm_byYear</code></td>
+</tr>
+</tbody>
+</table>
+<p>* The weight assigned to each author is fractional (considering both publication count and co-authorship).<br>
+** Gini concentration computed using the number of published articles per author as weight.<br>
+*** Top cited authors, where citation counts are normalized by dividing each article’s citation count by the average citations of all articles published in the same year.</p>
+</section>
+<section id="topics" class="level3">
+<h3 class="anchored" data-anchor-id="topics">🔹 Topics</h3>
+<p>This group of indicators summarizes the conceptual and thematic content of the scientific output produced by AHSCs.<br>
+It includes hierarchical concept levels (from general disciplines to specific biomedical entities), MeSH terms, authors’ keywords, and text-mined bigrams from titles and abstracts.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>topConcept_L0</code></td>
+<td>Most frequent level 0 concepts (general disciplines, e.g., MEDICINE, BIOLOGY)</td>
+</tr>
+<tr class="even">
+<td><code>topFreq_L0</code></td>
+<td>Frequencies associated with top level 0 concepts</td>
+</tr>
+<tr class="odd">
+<td><code>topConcept_L1</code></td>
+<td>Most frequent level 1 concepts (subdisciplines or specializations, e.g., CARDIOLOGY, SURGERY)</td>
+</tr>
+<tr class="even">
+<td><code>topFreq_L1</code></td>
+<td>Frequencies associated with top level 1 concepts</td>
+</tr>
+<tr class="odd">
+<td><code>topConcept_L2</code></td>
+<td>Most frequent level 2 concepts (more specific topics)</td>
+</tr>
+<tr class="even">
+<td><code>topFreq_L2</code></td>
+<td>Frequencies associated with top level 2 concepts</td>
+</tr>
+<tr class="odd">
+<td><code>topConcept_L3</code></td>
+<td>Most frequent level 3 concepts (more detailed, e.g., related to diseases or methods)</td>
+</tr>
+<tr class="even">
+<td><code>topFreq_L3</code></td>
+<td>Frequencies associated with top level 3 concepts</td>
+</tr>
+<tr class="odd">
+<td><code>topConcept_L4</code></td>
+<td>Most frequent level 4 concepts (highest specificity, e.g., biological entities, anatomical structures)</td>
+</tr>
+<tr class="even">
+<td><code>topFreq_L4</code></td>
+<td>Frequencies associated with top level 4 concepts</td>
+</tr>
+<tr class="odd">
+<td><code>topMESH</code></td>
+<td>Most frequent MeSH terms associated with the articles (names; <code>_n</code> frequency)</td>
+</tr>
+<tr class="even">
+<td><code>topprimary_topic.display_name</code></td>
+<td>Most frequent primary topics (names; <code>_n</code> frequency)</td>
+</tr>
+<tr class="odd">
+<td><code>topDE</code></td>
+<td>Most frequent authors’ keywords (names; <code>_n</code> frequency)</td>
+</tr>
+<tr class="even">
+<td><code>topTI_TM</code></td>
+<td>Most frequent bigrams extracted from titles (names; <code>_n</code> frequency)</td>
+</tr>
+<tr class="odd">
+<td><code>topAB_TM</code></td>
+<td>Most frequent bigrams extracted from abstracts (names; <code>_n</code> frequency)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="altmetrics-social-digital-attention" class="level2">
+<h2 class="anchored" data-anchor-id="altmetrics-social-digital-attention">📣 Altmetrics: Social &amp; Digital Attention</h2>
+<p>This section includes indicators that capture the online visibility, public engagement, and media attention of scientific publications produced by AHSCs.<br>
+Metrics are collected via the Altmetric API and provide aggregated and disaggregated views of attention across platforms such as social media, blogs, news outlets, and policy documents.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>nDoc_wALTM</code></td>
+<td>Number of articles in the year with at least one Altmetric Score (Altmetric Score &gt; 0)</td>
+</tr>
+<tr class="even">
+<td><code>percDoc_wALTM</code></td>
+<td>Percentage of articles with Altmetric Score &gt; 0 out of total articles published</td>
+</tr>
+</tbody>
+</table>
+<p><strong><em>The 75th percentile (top 25%) was computed for the following indicators*</em></strong>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><code>altmetric_score</code></td>
+<td>Altmetric Score value</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_accounts_count</code></td>
+<td>Number of unique accounts mentioning the article</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_fbwalls_count</code></td>
+<td>Number of Facebook wall mentions</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_feeds_count</code></td>
+<td>Number of mentions in RSS feeds and blogs</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_gplus_count</code></td>
+<td>Number of mentions on Google+</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_msm_count</code></td>
+<td>Number of mentions in mainstream media (newspapers, magazines, etc.)</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_patents_count</code></td>
+<td>Number of mentions in patents</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_peer_review_sites_count</code></td>
+<td>Number of mentions on peer review sites (e.g., PubPeer)</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_policies_count</code></td>
+<td>Number of citations in policy documents</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_posts_count</code></td>
+<td>Total mentions in posts (including blogs, forums, etc.)</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_rdts_count</code></td>
+<td>Number of mentions in Reddit threads</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_rh_count</code></td>
+<td>Number of mentions in Research Highlights</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_tweeters_count</code></td>
+<td>Number of Twitter/X users who mentioned the article</td>
+</tr>
+<tr class="even">
+<td><code>cited_by_videos_count</code></td>
+<td>Number of mentions in video content (e.g., YouTube)</td>
+</tr>
+<tr class="odd">
+<td><code>cited_by_wikipedia_count</code></td>
+<td>Number of citations on Wikipedia</td>
+</tr>
+<tr class="even">
+<td><code>cohorts.com</code></td>
+<td>Number of general public users interacting with the article</td>
+</tr>
+<tr class="odd">
+<td><code>cohorts.doc</code></td>
+<td>Number of interactions by professionals (clinicians, operators, policy makers)</td>
+</tr>
+</tbody>
+</table>
+<p>* For each Altmetric indicator, the 75th percentile (top 25% - <code>_thirdQu</code>) was calculated. The focus was placed on the 75th percentile to better capture significant engagement levels. This choice was made because a large proportion of publications lack Altmetric data or report zero activity across most sources, which could bias the overall statistics.</p>
+</section>
+<section id="industrial-impact-research-innovation" class="level2">
+<h2 class="anchored" data-anchor-id="industrial-impact-research-innovation">💡 Industrial Impact &amp; Research Innovation</h2>
+<p>This section includes a description of the key indicators measured on patents collected from the Dimensions database. These variables describe yearly statistics on patent status, classification, inventorship, and jurisdiction, along with metadata from original documentation.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>n_patentsDistinct</code></td>
+<td>Number of distinct patents (unique Family ID) per year.</td>
+</tr>
+<tr class="even">
+<td><code>nPatentStatus_</code></td>
+<td>Number of patents by legal status relates to information on the events during the lifetime of a patent application (e.g., Abandoned, Pending, Expired).</td>
+</tr>
+<tr class="odd">
+<td><code>nPatentPubType_Application</code></td>
+<td>Number of patents of type ‘Application’.</td>
+</tr>
+<tr class="even">
+<td><code>nPatentPubType_Grant</code></td>
+<td>Number of patents of type ‘Grant’.</td>
+</tr>
+<tr class="odd">
+<td><code>nPatentPubType_N/A</code></td>
+<td>Number of patents with unspecified publication type.</td>
+</tr>
+<tr class="even">
+<td><code>avg_citations_Patent</code></td>
+<td>Average number of citations received by patents per year.</td>
+</tr>
+<tr class="odd">
+<td><code>avg_Inventors_Patent</code></td>
+<td>Average number of inventors per patent per year.</td>
+</tr>
+<tr class="even">
+<td><code>inventor_per_AUIN_100</code></td>
+<td>Average number of inventors listed in patents per 100 internal authors (AUIN).</td>
+</tr>
+<tr class="odd">
+<td><code>avg_InstitutesInvolved_Patent</code></td>
+<td>Average number of institutes involved per patent per year.</td>
+</tr>
+<tr class="even">
+<td><code>nPatent_singleInventor</code></td>
+<td>Number of patents with a single inventor.</td>
+</tr>
+<tr class="odd">
+<td><code>n_Patents_CoAff</code></td>
+<td>Number of patents with institutional co-affiliations (institutions involved &gt; 1).</td>
+</tr>
+<tr class="even">
+<td><code>n_Jurisdiction_distinct</code></td>
+<td>Number of distinct jurisdictions where patents were granted.</td>
+</tr>
+<tr class="odd">
+<td><code>nJurisd_</code></td>
+<td>Number of patents granted in one of the Jurisdictions (AU = Australia, US = United States, CH = Switzerland, etc.).</td>
+</tr>
+<tr class="even">
+<td><code>nPatentKC_</code></td>
+<td>Number of patents by Kind Code (a standardized alphanumeric code used to classify and categorize patents based on their type and purpose) from DOCDB.</td>
+</tr>
+<tr class="odd">
+<td><code>top_Inventor names_Patent</code></td>
+<td>Most frequent inventors of the patent (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_Original assignee names_Patent</code></td>
+<td>Most frequent organisations that first owned the patent, as they appear in the original document (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Fields of Research (ANZSRC 2020)_Patent</code></td>
+<td>Most frequent Fields of Research covers all areas of research and emerging areas of study from the Australian and New Zealand Standard Research Classification (ANZSRC) (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_RCDC Categories_Patent</code></td>
+<td>Most frequent Research, Condition, and Disease Categorization (RCDC) categories used by the NIH (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_HRCS RAC Categories_Patent</code></td>
+<td>Most frequent Health Research Classification System (HRCS) subdivided into the Research Activity Classifications (RAC) (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_IPCR_Patent</code></td>
+<td>Most frequent ICRP Cancer Types (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_CPC_Patent</code></td>
+<td>Most frequent Cooperative Patent Classification Categorization (names; <code>_n</code> frequency).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="clinical-research-activity" class="level2">
+<h2 class="anchored" data-anchor-id="clinical-research-activity">🧪 Clinical Research Activity</h2>
+<p>This section provides indicators derived from clinical trials and dataset data. These indicators support analysis of research activity using data exported from Dimensions.</p>
+<section id="clinical-trials" class="level3">
+<h3 class="anchored" data-anchor-id="clinical-trials">🔹 Clinical Trials</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>n_clTrial</code></td>
+<td>Number of clinical trials started in the given year.</td>
+</tr>
+<tr class="even">
+<td><code>avg_durationYear_clTrial</code></td>
+<td>Average duration of clinical trials (in years).</td>
+</tr>
+<tr class="odd">
+<td><code>avg_participants_clTrial</code></td>
+<td>Average number of participants per trial.</td>
+</tr>
+<tr class="even">
+<td><code>clTrial_perAUIN_100</code></td>
+<td>Average number of clinical trials per 100 internal authors (AUIN)</td>
+</tr>
+<tr class="odd">
+<td><code>nClTrial_w_AltmScore</code></td>
+<td>Number of trials with an Altmetric score.</td>
+</tr>
+<tr class="even">
+<td><code>cl_AltmS_rel</code></td>
+<td>Percentage of clinical trials with an Altmetric score among all clinical trials started in the year.</td>
+</tr>
+<tr class="odd">
+<td><code>avg_sponsor_clTrial</code></td>
+<td>Average number of sponsors/collaborators per trial.</td>
+</tr>
+<tr class="even">
+<td><code>nclTrialPhase_</code></td>
+<td>Number of clinical trials by Phase (e.g., Phase 1, Phase 1/2 combined).</td>
+</tr>
+<tr class="odd">
+<td><code>nclTrialPhase_N/A</code></td>
+<td>Trials with no phase declared. N/A (not applicable) typically indicates a single-arm trial.</td>
+</tr>
+<tr class="even">
+<td><code>nclTrialPhase_Post Authorisation Studies</code></td>
+<td>Number of post-authorisation studies.</td>
+</tr>
+<tr class="odd">
+<td><code>nclTrial_StudyType_</code></td>
+<td>Number of clinical trials by study type (e.g., interventional, observational).</td>
+</tr>
+<tr class="even">
+<td><code>nclTrial_Gender_</code></td>
+<td>Number of clinical trials by gender subjects included (All, Male, Female).</td>
+</tr>
+<tr class="odd">
+<td><code>nclTrial_Registry_ClinicalTrials.gov</code></td>
+<td>Number of trials registered in the ClinicalTrials.gov registry.</td>
+</tr>
+<tr class="even">
+<td><code>top_funder_country</code></td>
+<td>Most frequent funder countries (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Fields of Research (ANZSRC 2020)_clTrial</code></td>
+<td>Most frequent fields of research (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_RCDC Categories_clTrial</code></td>
+<td>Most frequent RCDC categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_HRCS HC Categories_clTrial</code></td>
+<td>Most frequent HRCS health categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_HRCS RAC Categories_clTrial</code></td>
+<td>Most frequent HRCS research activity categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Cancer Types_clTrial</code></td>
+<td>Most frequent cancer types (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_CSO Categories_clTrial</code></td>
+<td>Most frequent CSO categories (names, <code>_n</code>: frequency).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="datasets" class="level3">
+<h3 class="anchored" data-anchor-id="datasets">🔹 Datasets</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>n_dataset</code></td>
+<td>Number of of free-available datasets published in the year.</td>
+</tr>
+<tr class="even">
+<td><code>top_Repository_Dataset</code></td>
+<td>Most frequent dataset repositories (names, <code>_n</code>: frequency)</td>
+</tr>
+<tr class="odd">
+<td><code>top_Fields of Research (ANZSRC 2020)_Dataset</code></td>
+<td>Most frequent fields of research (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_RCDC Categories_Dataset</code></td>
+<td>Most frequent RCDC categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_HRCS HC Categories_Dataset</code></td>
+<td>Most frequent HRCS health categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_HRCS RAC Categories_Dataset</code></td>
+<td>Most frequent HRCS research activity categories (names, <code>_n</code>: frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Health Research Areas_Dataset</code></td>
+<td>Most frequent health research areas (names, <code>_n</code>: frequency)</td>
+</tr>
+<tr class="even">
+<td><code>top_Broad Research Areas_Dataset</code></td>
+<td>Most frequent broad research areas (names, <code>_n</code>: frequency)</td>
+</tr>
+<tr class="odd">
+<td><code>top_Cancer Types_Dataset</code></td>
+<td>Most frequent cancer types addressed in datasets (names, <code>_n</code>: frequency)</td>
+</tr>
+<tr class="even">
+<td><code>top_Sustainable Development Goals_Dataset</code></td>
+<td>Most frequently addressed Sustainable Development Goals (names, <code>_n</code>: frequencies)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="funding-and-grants" class="level2">
+<h2 class="anchored" data-anchor-id="funding-and-grants">💶 Funding and Grants</h2>
+<p>This section presents indicators related to competitive funding obtained by Italian AHSCs, covering financial aspects, international collaborations, outputs, and key actors involved in funded research projects.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Variable</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>n_grants</code></td>
+<td>Number of grants.</td>
+</tr>
+<tr class="even">
+<td><code>avg_funding_EUR</code></td>
+<td>Average total funding per grant (in EUR).</td>
+</tr>
+<tr class="odd">
+<td><code>avg_funding_EUR_perOrganization</code></td>
+<td>Average funding per research organization involved in a grant (in EUR).</td>
+</tr>
+<tr class="even">
+<td><code>avg_durationYear_grant</code></td>
+<td>Average duration of grants (in years).</td>
+</tr>
+<tr class="odd">
+<td><code>avg_Organization_per_grant</code></td>
+<td>Average number of research organizations involved per grant.</td>
+</tr>
+<tr class="even">
+<td><code>avg_countries_per_grant</code></td>
+<td>Average number of distinct countries involved per grant.</td>
+</tr>
+<tr class="odd">
+<td><code>perc_grant_internationalColl</code></td>
+<td>Percentage of grants with international collaboration.</td>
+</tr>
+<tr class="even">
+<td><code>avg_ResultingPublications_per_grant</code></td>
+<td>Average number of resulting publications per grant.</td>
+</tr>
+<tr class="odd">
+<td><code>totFundingOrgbyActivedGrant</code></td>
+<td>Total amount of funding (in EUR) available to the institution in a given year, based on grants active in that year.</td>
+</tr>
+<tr class="even">
+<td><code>avgPubByActivedFundingGrant_1000</code></td>
+<td>Number of publications produced per 1000 EUR of funding available to the institution in a given year, based on grants active in that year.</td>
+</tr>
+<tr class="odd">
+<td><code>top_Research Organization - standardized_Grants</code></td>
+<td>Most frequent research organizations (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_Funder_Grants</code></td>
+<td>Most frequent funding bodies (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Funder Group_Grants</code></td>
+<td>Most frequent funder groups (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_Program_Grants</code></td>
+<td>Most frequent funding programs (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Fields of Research (ANZSRC 2020)_Grants</code></td>
+<td>Most frequent research fields based on ANZSRC 2020 (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_RCDC Categories_Grants</code></td>
+<td>Most RCDC categories (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_HRCS HC Categories_Grants</code></td>
+<td>Most frequent HRCS Health Categories (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_HRCS RAC Categories_Grants</code></td>
+<td>Most frequent HRCS Research Activities Categories (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Cancer Types_Grants</code></td>
+<td>Most frequent studied cancer types (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_CSO Categories_Grants</code></td>
+<td>Most frequent Common Scientific Outline (CSO) categories (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="odd">
+<td><code>top_Units of Assessment_Grants</code></td>
+<td>Most frequent Units of Assessment (names; <code>_n</code> frequency).</td>
+</tr>
+<tr class="even">
+<td><code>top_Sustainable Development Goals_Grants</code></td>
+<td>Most frequently addressed Sustainable Development Goals (names; <code>_n</code> frequency).</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,24 @@
+---
+format: html
+page-layout: custom
+---
+
+::::: {.container style="margin-top: 3em;"}
+:::: {style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2em;"}
+<!-- Left: logo -->
+
+<!-- Right: title + description + button -->
+
+::: {style="flex: 3; min-width: 300px;"}
+## ***The value of scientific production for patient care in Academic Health Science Centres***
+
+<p style="font-size: 1.1em; line-height: 1.6;">
+
+A national research project on **Academic Health Research Value (AHRV)** funded through the PRIN 2022 PNRR programme. This research investigates how scientific production in Italian Academic Health Science Centres contributes to patient care quality, outcomes, and healthcare performance.
+
+</p>
+
+<a href="theProject.qmd" class="btn btn-primary" role="button">The Project</a>
+:::
+::::
+:::::

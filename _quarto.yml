@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "AHRV"
+  navbar:
+    left:
+      - text: The Project
+        href: theProject.qmd
+      - text: Research Team
+        href: team.qmd
+      - text: Research Metrics
+        menu:
+        - text: Sources
+          href: sources.qmd
+        - text: Performance Indicators
+          href: performance.qmd
+        - text: R-daisy
+          href: rdaisy.qmd
+      - text: Data repository
+        menu:
+        - text: Data Description
+          href: description.qmd
+        - text: Data Structure
+          href: datastructure.qmd
+        - text: AHC data
+          href: data.qmd
+      - text: References & Products
+        menu:
+        - text: Project References
+          href: references.qmd
+        - text: Publications
+          href: publications.qmd
+        - text: Conferences
+          href: conferences.qmd
+        - text: Workshops & Team Meetings
+          href: workshops.qmd
+format:
+  html:
+    include-in-header: _includes/banner.html
+    theme: litera
+    css: styles.css
+    toc: true
+    page-layout: full
+
+editor: visual
+
