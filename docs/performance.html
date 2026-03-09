@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.8.25">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>performance – AHRV</title>
+<title>Performance Indicators – AHSC</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -32,14 +32,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc539113232677d296c547e50173fa21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,8 +98,10 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AHRV</span>
+    <span class="navbar-title">AHSC</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -122,7 +125,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-metrics">    
         <li>
     <a class="dropdown-item" href="./sources.html">
- <span class="dropdown-text">Sources</span></a>
+ <span class="dropdown-text">Data Sources</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./performance.html">
@@ -130,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./rdaisy.html">
- <span class="dropdown-text">R-daisy</span></a>
+ <span class="dropdown-text">Composite Indicator</span></a>
   </li>  
     </ul>
   </li>
@@ -192,142 +195,172 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#performance-indicators" id="toc-performance-indicators" class="nav-link active" data-scroll-target="#performance-indicators">Performance Indicators</a></li>
-  <li><a href="#bibliometric-dimension" id="toc-bibliometric-dimension" class="nav-link" data-scroll-target="#bibliometric-dimension">📚 Bibliometric Dimension</a>
+  <li><a href="#a-multidimensional-framework-for-research-performance" id="toc-a-multidimensional-framework-for-research-performance" class="nav-link active" data-scroll-target="#a-multidimensional-framework-for-research-performance">A Multidimensional Framework for Research Performance</a></li>
+  <li><a href="#bibliometric-dimension" id="toc-bibliometric-dimension" class="nav-link" data-scroll-target="#bibliometric-dimension">Bibliometric Dimension</a>
   <ul class="collapse">
-  <li><a href="#productivity" id="toc-productivity" class="nav-link" data-scroll-target="#productivity">🔹 Productivity</a></li>
-  <li><a href="#impact" id="toc-impact" class="nav-link" data-scroll-target="#impact">🔹 Impact</a></li>
-  <li><a href="#collaboration" id="toc-collaboration" class="nav-link" data-scroll-target="#collaboration">🔹 Collaboration</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">🔹 Topics</a></li>
-  <li><a href="#talent" id="toc-talent" class="nav-link" data-scroll-target="#talent">🔹 Talent</a></li>
+  <li><a href="#productivity" id="toc-productivity" class="nav-link" data-scroll-target="#productivity">Productivity</a></li>
+  <li><a href="#impact" id="toc-impact" class="nav-link" data-scroll-target="#impact">Impact</a></li>
+  <li><a href="#disruption-and-novelty" id="toc-disruption-and-novelty" class="nav-link" data-scroll-target="#disruption-and-novelty">Disruption and Novelty</a></li>
+  <li><a href="#collaboration" id="toc-collaboration" class="nav-link" data-scroll-target="#collaboration">Collaboration</a></li>
+  <li><a href="#thematic-orientation" id="toc-thematic-orientation" class="nav-link" data-scroll-target="#thematic-orientation">Thematic Orientation</a></li>
+  <li><a href="#talent-distribution" id="toc-talent-distribution" class="nav-link" data-scroll-target="#talent-distribution">Talent Distribution</a></li>
   </ul></li>
-  <li><a href="#social-and-digital-dimension" id="toc-social-and-digital-dimension" class="nav-link" data-scroll-target="#social-and-digital-dimension">🌍 Social and Digital Dimension</a></li>
-  <li><a href="#industrial-impact-research-innovation" id="toc-industrial-impact-research-innovation" class="nav-link" data-scroll-target="#industrial-impact-research-innovation">💡 Industrial Impact &amp; Research Innovation</a></li>
-  <li><a href="#clinical-research-activity" id="toc-clinical-research-activity" class="nav-link" data-scroll-target="#clinical-research-activity">🧪 Clinical Research Activity</a></li>
-  <li><a href="#funding-and-grants" id="toc-funding-and-grants" class="nav-link" data-scroll-target="#funding-and-grants">💶 Funding and Grants</a></li>
+  <li><a href="#social-and-digital-impact" id="toc-social-and-digital-impact" class="nav-link" data-scroll-target="#social-and-digital-impact">Social and Digital Impact</a></li>
+  <li><a href="#industrial-impact-and-research-innovation" id="toc-industrial-impact-and-research-innovation" class="nav-link" data-scroll-target="#industrial-impact-and-research-innovation">Industrial Impact and Research Innovation</a></li>
+  <li><a href="#clinical-research-activity" id="toc-clinical-research-activity" class="nav-link" data-scroll-target="#clinical-research-activity">Clinical Research Activity</a></li>
+  <li><a href="#funding-and-grants" id="toc-funding-and-grants" class="nav-link" data-scroll-target="#funding-and-grants">Funding and Grants</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Performance Indicators</h1>
+</div>
 
 
 
+<div class="quarto-title-meta column-page-left">
 
-<section id="performance-indicators" class="level2">
-<h2 class="anchored" data-anchor-id="performance-indicators">Performance Indicators</h2>
-<p>The SciK-Health project aims to develop a multidimensional framework to assess the research performance of Italian Academic Health Science Centres (AHSCs).<br>
-By combining data from OpenAlex, Dimensions, and Altmetric, we identify key metrics across several dimensions, including bibliometrics, funding, innovation, and societal engagement.</p>
-<p>This section describes the indicators currently adopted to evaluate the scientific productivity, impact, collaboration patterns, thematic focus, and talent distribution within AHSCs.</p>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="a-multidimensional-framework-for-research-performance" class="level2">
+<h2 class="anchored" data-anchor-id="a-multidimensional-framework-for-research-performance">A Multidimensional Framework for Research Performance</h2>
+<p>The AHSC project develops a comprehensive, multidimensional framework to assess the research performance of Italian Academic Health Science Centres. By combining data from OpenAlex, Dimensions, PubMed, and Altmetric, we define and compute a rich set of indicators across <strong>five key dimensions</strong>: bibliometrics, social impact, industrial innovation, clinical research, and funding capacity.</p>
+<p>All scientometric measures are <strong>normalized</strong> considering various aspects such as AHSC size, research output types, and subject sub-categories, enabling fair and meaningful comparisons across institutions of different scale and disciplinary focus.</p>
+<p>The analytical backbone of the project is the <strong>bibliometrix</strong> R-package — a comprehensive, open-source tool for quantitative research in bibliometrics and scientometrics. For this project, bibliometrix has been upgraded to accommodate all types of scientometric data, creating a new analytical platform called <strong>Scientometrix</strong> that allows analyzing research outputs in a combined, multidimensional fashion.</p>
 <hr>
 </section>
 <section id="bibliometric-dimension" class="level2">
-<h2 class="anchored" data-anchor-id="bibliometric-dimension">📚 Bibliometric Dimension</h2>
+<h2 class="anchored" data-anchor-id="bibliometric-dimension">Bibliometric Dimension</h2>
 <section id="productivity" class="level3">
-<h3 class="anchored" data-anchor-id="productivity">🔹 Productivity</h3>
-<p>Research output is measured by the total number of scientific articles published by each AHSC.<br>
-We also consider authorship patterns through:</p>
+<h3 class="anchored" data-anchor-id="productivity">Productivity</h3>
+<p>Research productivity captures the volume and intensity of scientific output. We calculate it as the ratio between AHSC publications and the total number of affiliated authors — a necessary normalization step for comparing AHSCs of different sizes.</p>
+<p>Key indicators include:</p>
 <ul>
-<li>Average number of articles per internal author</li>
-<li>Share of internal authors in first, last, and corresponding positions</li>
-<li>Proportion of Open Access publications</li>
-<li>Number of single-authored articles</li>
+<li><strong>Scientific productivity</strong>: Publications per internal author (fractional counting)</li>
+<li><strong>Publication growth rate</strong>: Annual percentage of growth or decrease in publications over the considered timespan</li>
+<li><strong>Authorship patterns</strong>: Share of internal authors in first, last, and corresponding positions</li>
+<li><strong>Open Access share</strong>: Proportion of publications available in Open Access</li>
+<li><strong>Single-authored articles</strong>: Number of articles produced independently</li>
 </ul>
 <p>These indicators reflect both institutional research engagement and the level of independent scholarship.</p>
 <hr>
 </section>
 <section id="impact" class="level3">
-<h3 class="anchored" data-anchor-id="impact">🔹 Impact</h3>
-<p>Citation-based indicators are used to assess research influence:</p>
+<h3 class="anchored" data-anchor-id="impact">Impact</h3>
+<p>Impact indicators assess the influence and quality of research output through citations and journal prestige.</p>
 <ul>
-<li>Average citations per article</li>
-<li>Normalized citation scores (field-weighted)</li>
-<li>Share of publications in the top 10% journals (Scopus 2023)</li>
-<li>Citation trends over the past decade</li>
+<li><strong>Research Impact (RI)</strong>: Total citations (TC) associated with the i-th AHSC, normalized by the total number of published papers (M): RI = TC / M</li>
+<li><strong>Field-weighted citation scores</strong>: Normalized citation metrics accounting for disciplinary differences</li>
+<li><strong>Top journal share</strong>: Percentage of publications in the top 10% journals</li>
+<li><strong>Citation trends</strong>: Temporal evolution of citation patterns over the observation period</li>
 </ul>
-<p>Together, these metrics provide insights into both short- and long-term academic visibility.</p>
+<p>The impact factor remains dominant in research evaluation, but we complement it with field-normalized measures to account for disciplinary citation practices.</p>
+<hr>
+</section>
+<section id="disruption-and-novelty" class="level3">
+<h3 class="anchored" data-anchor-id="disruption-and-novelty">Disruption and Novelty</h3>
+<p>These recent metrics capture the <strong>innovative character</strong> of research output:</p>
+<ul>
+<li><strong>Disruption index</strong>: Measures whether a publication introduces a new direction (disruptive) or consolidates existing knowledge (consolidating), based on atypical combinations of journals, references, keywords, and topics</li>
+<li><strong>Novelty/Conventionality index</strong>: Assesses the degree to which a publication combines established and novel ideas</li>
+<li><strong>Interdisciplinarity indexes</strong>: Quantify the diversity of disciplines or journals reflected in a publication’s references and citation relationships, using the <strong>Rao-Stirling diversity index</strong>, the <strong>Gini coefficient</strong>, and <strong>entropy measures</strong></li>
+</ul>
+<p>These indicators identify AHSCs that are at the frontier of scientific innovation versus those focused on incremental research.</p>
 <hr>
 </section>
 <section id="collaboration" class="level3">
-<h3 class="anchored" data-anchor-id="collaboration">🔹 Collaboration</h3>
-<p>Collaboration is captured through:</p>
+<h3 class="anchored" data-anchor-id="collaboration">Collaboration</h3>
+<p>Collaboration indicators reveal the extent of networking, interdisciplinary effort, and participation in multi-center research:</p>
 <ul>
-<li>Percentage of articles with international co-authorship</li>
-<li>Cross-institutional affiliations among authors</li>
-<li>Average number of authors per article</li>
+<li><strong>International co-authorship rate</strong>: Percentage of articles with authors from foreign institutions</li>
+<li><strong>Cross-institutional affiliations</strong>: Partnerships across different AHSCs and external research centers</li>
+<li><strong>Average number of authors per article</strong>: Proxy for team-based research culture</li>
 </ul>
-<p>These indicators reveal the extent of networking, interdisciplinary effort, and participation in multi-center research projects.</p>
 <hr>
 </section>
-<section id="topics" class="level3">
-<h3 class="anchored" data-anchor-id="topics">🔹 Topics</h3>
-<p>Thematic orientation is analyzed using:</p>
+<section id="thematic-orientation" class="level3">
+<h3 class="anchored" data-anchor-id="thematic-orientation">Thematic Orientation</h3>
+<p>Thematic analysis characterizes the scientific specialization of each AHSC:</p>
 <ul>
-<li>MeSH terms and primary research topics</li>
-<li>Bigrams from titles and abstracts</li>
-<li>Network similarity of research profiles across AHSCs</li>
+<li><strong>MeSH terms and primary research topics</strong>: Standardized classification of clinical and biomedical research areas</li>
+<li><strong>Concept mapping</strong>: Hierarchical topic classification from OpenAlex</li>
+<li><strong>Bigrams from titles and abstracts</strong>: Text-mining of publication content</li>
+<li><strong>Network similarity</strong>: Comparison of research profiles across AHSCs using co-occurrence and coupling techniques</li>
 </ul>
-<p>These approaches help identify scientific specialization and thematic convergence/divergence among institutions.</p>
+<p>These approaches support <strong>science mapping</strong> — identifying thematic convergence, divergence, and emerging research fronts across institutions.</p>
 <hr>
 </section>
-<section id="talent" class="level3">
-<h3 class="anchored" data-anchor-id="talent">🔹 Talent</h3>
-<p>Scientific talent is assessed through equity and leadership indicators:</p>
+<section id="talent-distribution" class="level3">
+<h3 class="anchored" data-anchor-id="talent-distribution">Talent Distribution</h3>
+<p>Talent indicators assess the internal distribution and concentration of research activity:</p>
 <ul>
-<li>Gini coefficient on publication activity (equal and fractional)</li>
-<li>Identification of top contributors based on volume and impact</li>
+<li><strong>Gini coefficient</strong>: Computed on both equal and fractional publication counts, measuring inequality in research productivity among affiliated researchers</li>
+<li><strong>Top contributors</strong>: Identification of high-performing researchers based on volume, impact, and leadership roles</li>
 </ul>
-<p>These metrics shed light on internal talent distribution and the presence of high-performing researchers.</p>
+<p>These metrics shed light on whether scientific output is concentrated among few prolific researchers or distributed more broadly within the institution.</p>
 <hr>
 </section>
 </section>
-<section id="social-and-digital-dimension" class="level2">
-<h2 class="anchored" data-anchor-id="social-and-digital-dimension">🌍 Social and Digital Dimension</h2>
-<p>This dimension evaluates the public and policy-level visibility of scientific research produced by AHSCs, using <strong>altmetrics</strong> as a complementary perspective to traditional citation-based indicators.</p>
+<section id="social-and-digital-impact" class="level2">
+<h2 class="anchored" data-anchor-id="social-and-digital-impact">Social and Digital Impact</h2>
+<p>Altmetrics provide a complementary perspective to traditional citation-based indicators, capturing the <strong>public and policy-level visibility</strong> of research. Altmetrics should not be seen as alternatives but as complementary to traditional measurements — they assess the immediate social impact of a research paper by measuring its digital circulation in real time.</p>
 <p>Key indicators include:</p>
 <ul>
-<li><strong>Altmetric Attention Score (AAS)</strong>: median score per institution, summarizing attention across platforms</li>
-<li><strong>Percentage of publications with an AAS &gt; 0</strong></li>
-<li><strong>Distribution of engagement types</strong>: including media coverage, social media mentions, blog posts, policy citations, and Wikipedia references</li>
+<li><strong>Altmetric Attention Score (AAS)</strong>: Median score per institution, summarizing attention across platforms (social media, news, blogs, policy documents, Wikipedia)</li>
+<li><strong>Coverage rate</strong>: Percentage of publications with an AAS &gt; 0</li>
+<li><strong>Engagement distribution</strong>: Breakdown by media coverage, social media mentions, blog posts, policy citations, and Wikipedia references</li>
 </ul>
-<p>These indicators help quantify the <strong>societal resonance</strong> of research output, highlighting the extent to which AHSC-based publications are visible and engaged with outside of the academic community.</p>
+<p>Research shows a meaningful relationship between the altmetric data of an article and the citations it subsequently receives, reinforcing the value of social impact metrics as early signals of academic influence.</p>
 <hr>
 </section>
-<section id="industrial-impact-research-innovation" class="level2">
-<h2 class="anchored" data-anchor-id="industrial-impact-research-innovation">💡 Industrial Impact &amp; Research Innovation</h2>
-<p>Innovation capacity is assessed through indicators based on <strong>patents</strong>, which serve as a proxy for knowledge transfer and technological advancement within AHSCs.</p>
+<section id="industrial-impact-and-research-innovation" class="level2">
+<h2 class="anchored" data-anchor-id="industrial-impact-and-research-innovation">Industrial Impact and Research Innovation</h2>
+<p>Patent metadata measure the capacity for <strong>innovation and technology transfer</strong>. Patent scientometrics is analogous to literature bibliometrics — it applies similar analytical techniques to identify emerging technologies and disruptive innovations.</p>
 <p>Key indicators include:</p>
 <ul>
 <li><strong>Number of patents</strong> registered per institution</li>
-<li><strong>Classification of patents</strong> by technological domain (e.g., medical devices, pharmaceuticals)</li>
-<li><strong>Identification of top inventors</strong>, based on volume and relevance of patents filed</li>
+<li><strong>Technological domain classification</strong>: Distribution across medical devices, pharmaceuticals, biotechnology, and other fields</li>
+<li><strong>Top inventors</strong>: Identification based on volume and relevance of patents filed</li>
+<li><strong>Citation analysis</strong>: Citations associated with clinical trials and patent documents, revealing the industrial impact of academic research</li>
 </ul>
-<p>These indicators provide insights into each AHSC’s role in translating research into applied technologies and highlight leadership in innovation-intensive domains.</p>
 <hr>
 </section>
 <section id="clinical-research-activity" class="level2">
-<h2 class="anchored" data-anchor-id="clinical-research-activity">🧪 Clinical Research Activity</h2>
-<p>Clinical trials represent a critical interface between scientific discovery and patient care. They reflect an institution’s capacity to translate research into evidence-based interventions.</p>
+<h2 class="anchored" data-anchor-id="clinical-research-activity">Clinical Research Activity</h2>
+<p>Clinical trials represent a critical interface between scientific discovery and patient care. In the life sciences, they are research studies performed on people aimed at evaluating medical, surgical, or behavioral interventions — often used to determine if a new treatment is more effective and/or has fewer harmful side effects than the standard.</p>
 <p>Key indicators include:</p>
 <ul>
 <li><strong>Number of newly initiated clinical trials</strong> per AHSC</li>
-<li><strong>Average funding amount</strong> per clinical trial (as a proxy for resource allocation)</li>
-<li><strong>Distribution by trial phase</strong> (e.g., Phase I–IV), to distinguish early-stage vs.&nbsp;late-stage research engagement</li>
-<li><strong>Collaboration metrics</strong>, capturing partnerships between AHSCs, healthcare providers, and external research centers</li>
+<li><strong>Average funding amount</strong> per trial, as a proxy for resource allocation</li>
+<li><strong>Distribution by trial phase</strong> (Phase I–IV), distinguishing early-stage discovery from late-stage translational research</li>
+<li><strong>Collaboration metrics</strong>: Partnerships between AHSCs, healthcare providers, industry, and external research centers</li>
+<li><strong>Citation impact</strong>: Citations received by clinical trial publications, measuring their influence on subsequent research</li>
 </ul>
-<p>These indicators highlight the role of AHSCs in driving medical innovation and their level of integration between academic research and clinical application.</p>
 <hr>
 </section>
 <section id="funding-and-grants" class="level2">
-<h2 class="anchored" data-anchor-id="funding-and-grants">💶 Funding and Grants</h2>
-<p>Research funding plays a central role in sustaining scientific activity and expanding institutional capabilities.</p>
+<h2 class="anchored" data-anchor-id="funding-and-grants">Funding and Grants</h2>
+<p>Grant metadata indicate an AHSC’s ability to <strong>attract funding</strong> and establish stable national and international collaborative networks. Research funding plays a central role in sustaining scientific activity and expanding institutional capabilities.</p>
 <p>Key indicators include:</p>
 <ul>
 <li><strong>Number of competitive research grants</strong> awarded to each AHSC</li>
 <li><strong>Total funding amount</strong> obtained, from both national and international sources</li>
-<li><strong>Grant success rate</strong>, calculated as the proportion of submitted proposals that received funding</li>
+<li><strong>Funding source diversity</strong>: Distribution across national agencies, EU programmes, and private foundations</li>
+<li><strong>Grant success rate</strong>: Proportion of submitted proposals that received funding</li>
 </ul>
-<p>These metrics reflect the institution’s ability to secure external resources, indicating both <strong>research capacity</strong> and <strong>competitiveness</strong> in the funding landscape.</p>
+<p>These metrics reflect both <strong>research capacity</strong> and <strong>competitiveness</strong> in an increasingly selective funding landscape.</p>
 
 
 </section>
@@ -384,13 +417,14 @@ We also consider authorship patterns through:</p>
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

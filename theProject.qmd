@@ -9,7 +9,7 @@ format: html
 
 ------------------------------------------------------------------------
 
-This is a national research project on **Academic Health Research Value (AHRV)** funded under the PRIN 2022 PNRR programme. It explores how research activities and scientific outputs of Italian Academic Health Science Centres (AHSCs) impact patient care quality, outcomes, and healthcare system performance.
+This is a national research project on **Academic Health Research Value (AHSC)** funded under the PRIN 2022 PNRR programme. It explores how research activities and scientific outputs of Italian Academic Health Science Centres (AHSCs) impact patient care quality, outcomes, and healthcare system performance.
 
 Academic Health Science Centres play a crucial role in healthcare systems worldwide, integrating three strategic missions: education, research, and advanced clinical care. Despite their importance, little is known about how these missions interact, particularly regarding the impact of research on patient care delivery.
 

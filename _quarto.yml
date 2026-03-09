@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "AHRV"
+  title: "AHSC"
   navbar:
     left:
       - text: The Project
@@ -12,11 +12,11 @@ website:
         href: team.qmd
       - text: Research Metrics
         menu:
-        - text: Sources
+        - text: Data Sources
           href: sources.qmd
         - text: Performance Indicators
           href: performance.qmd
-        - text: R-daisy
+        - text: Composite Indicator
           href: rdaisy.qmd
       - text: Data repository
         menu:
@@ -39,7 +39,7 @@ website:
 format:
   html:
     include-in-header: _includes/banner.html
-    theme: litera
+    theme: cosmo
     css: styles.css
     toc: true
     page-layout: full

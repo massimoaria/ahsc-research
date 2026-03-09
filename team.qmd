@@ -218,7 +218,7 @@ Department of Economics and Statistics\
 
 ## Research Fellows and Collaborators
 
-The following researchers have contributed to the **AHRV** project through research contracts or fellowships funded by the PNRR 2022 programme.
+The following researchers have contributed to the **AHSC** project through research contracts or fellowships funded by the PNRR 2022 programme.
 
 :::::: {style="display: flex; align-items: flex-start; gap: 1.5em; flex-wrap: wrap; margin-bottom: 2em;"}
 <!-- Left: Foto del membro -->

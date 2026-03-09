@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.8.25">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>rdaisy – AHRV</title>
+<title>Composite Indicator – AHSC</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -32,14 +32,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc539113232677d296c547e50173fa21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,8 +98,10 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AHRV</span>
+    <span class="navbar-title">AHSC</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -122,7 +125,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-metrics">    
         <li>
     <a class="dropdown-item" href="./sources.html">
- <span class="dropdown-text">Sources</span></a>
+ <span class="dropdown-text">Data Sources</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./performance.html">
@@ -130,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./rdaisy.html">
- <span class="dropdown-text">R-daisy</span></a>
+ <span class="dropdown-text">Composite Indicator</span></a>
   </li>  
     </ul>
   </li>
@@ -192,29 +195,105 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#r-daisy-a-synthetic-performance-dashboard-for-ahscs" id="toc-r-daisy-a-synthetic-performance-dashboard-for-ahscs" class="nav-link active" data-scroll-target="#r-daisy-a-synthetic-performance-dashboard-for-ahscs">🌼 R-daisy: A Synthetic Performance Dashboard for AHSCs</a></li>
+  <li><a href="#a-composite-indicator-of-research-performance" id="toc-a-composite-indicator-of-research-performance" class="nav-link active" data-scroll-target="#a-composite-indicator-of-research-performance">A Composite Indicator of Research Performance</a></li>
+  <li><a href="#the-rationale" id="toc-the-rationale" class="nav-link" data-scroll-target="#the-rationale">The Rationale</a></li>
+  <li><a href="#dimensions-of-the-indicator" id="toc-dimensions-of-the-indicator" class="nav-link" data-scroll-target="#dimensions-of-the-indicator">Dimensions of the Indicator</a></li>
+  <li><a href="#methodology" id="toc-methodology" class="nav-link" data-scroll-target="#methodology">Methodology</a>
+  <ul class="collapse">
+  <li><a href="#step-1-indicator-computation" id="toc-step-1-indicator-computation" class="nav-link" data-scroll-target="#step-1-indicator-computation">Step 1: Indicator Computation</a></li>
+  <li><a href="#step-2-consensus-ranking" id="toc-step-2-consensus-ranking" class="nav-link" data-scroll-target="#step-2-consensus-ranking">Step 2: Consensus Ranking</a></li>
+  <li><a href="#step-3-aggregation" id="toc-step-3-aggregation" class="nav-link" data-scroll-target="#step-3-aggregation">Step 3: Aggregation</a></li>
+  </ul></li>
+  <li><a href="#what-the-composite-indicator-enables" id="toc-what-the-composite-indicator-enables" class="nav-link" data-scroll-target="#what-the-composite-indicator-enables">What the Composite Indicator Enables</a></li>
+  <li><a href="#access-policy" id="toc-access-policy" class="nav-link" data-scroll-target="#access-policy">Access Policy</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Composite Indicator</h1>
+</div>
 
 
 
+<div class="quarto-title-meta column-page-left">
 
-<section id="r-daisy-a-synthetic-performance-dashboard-for-ahscs" class="level2">
-<h2 class="anchored" data-anchor-id="r-daisy-a-synthetic-performance-dashboard-for-ahscs">🌼 R-daisy: A Synthetic Performance Dashboard for AHSCs</h2>
-<p>R-daisy is a strategic tool designed for academic managers, research directors, policy-makers, and public or private funding institutions. It provides a concise and interpretable single-score indicator that summarizes the research performance profile of each Italian Academic Health Science Centre (AHSC).</p>
-<p>The name “R-daisy” metaphorically reflects the structure of the indicator: each petal of the daisy represents one of the key dimensions of research performance, derived from a rich and multi-source dataset:</p>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="a-composite-indicator-of-research-performance" class="level2">
+<h2 class="anchored" data-anchor-id="a-composite-indicator-of-research-performance">A Composite Indicator of Research Performance</h2>
+<p>The AHSC project constructs a <strong>synthetic, single-score indicator</strong> that summarizes the multidimensional research performance profile of each Italian Academic Health Science Centre. It is designed as a strategic tool for academic managers, research directors, policy-makers, and funding institutions — providing a concise and interpretable performance synthesis grounded in rigorous, reproducible methodology.</p>
+<hr>
+</section>
+<section id="the-rationale" class="level2">
+<h2 class="anchored" data-anchor-id="the-rationale">The Rationale</h2>
+<p>While literature and patent bibliometrics have long been established, newer data types — altmetrics, clinical trials, and grant data — have only recently been integrated into science mapping. Traditionally, these data have been employed <strong>separately</strong>. The AHSC project takes a fundamentally different approach: we use all these indicators <strong>in combination</strong> to understand the overall production of research output in a multidimensional and unified way.</p>
+<p>The goal is to produce an <strong>integrated and weighted score</strong> that simultaneously signals productivity, growth, impact, and novelty of scientific output — moving beyond fragmented, single-dimension evaluations.</p>
+<hr>
+</section>
+<section id="dimensions-of-the-indicator" class="level2">
+<h2 class="anchored" data-anchor-id="dimensions-of-the-indicator">Dimensions of the Indicator</h2>
+<p>The composite indicator integrates <strong>five key dimensions</strong> of research performance:</p>
+<ol type="1">
+<li><p><strong>Bibliometric dimension</strong> — Scientific productivity, citation impact, disruption and novelty, interdisciplinarity, collaboration patterns, and talent distribution</p></li>
+<li><p><strong>Social and digital dimension</strong> — Online attention, altmetric scores, media coverage, and policy engagement</p></li>
+<li><p><strong>Industrial impact and research innovation</strong> — Patent production, technological domains, and knowledge transfer capacity</p></li>
+<li><p><strong>Clinical research activity</strong> — Volume, phase distribution, and funding of clinical trials</p></li>
+<li><p><strong>Funding and grants</strong> — Grant volume, funding sources, success rates, and international competitiveness</p></li>
+</ol>
+<p>Each dimension is built upon rigorously harmonized metadata from OpenAlex, Dimensions, PubMed, and Altmetric.</p>
+<hr>
+</section>
+<section id="methodology" class="level2">
+<h2 class="anchored" data-anchor-id="methodology">Methodology</h2>
+<p>The construction of the composite indicator follows a multi-step process aligned with <strong>Milestone 2</strong> of the project:</p>
+<section id="step-1-indicator-computation" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-indicator-computation">Step 1: Indicator Computation</h3>
+<p>For each AHSC, all individual performance metrics described in the <a href="./performance.html">Performance Indicators</a> section are computed and normalized — accounting for institutional size, disciplinary composition, and research output types.</p>
+</section>
+<section id="step-2-consensus-ranking" class="level3">
+<h3 class="anchored" data-anchor-id="step-2-consensus-ranking">Step 2: Consensus Ranking</h3>
+<p>A <strong>consensus ranking</strong> is established across the multiple scientometric measures used to describe research performance. This step, led by the Federico II research unit, evaluates the coherence among different metrics and produces a stable, robust ordering of AHSCs that is not dependent on any single indicator.</p>
+</section>
+<section id="step-3-aggregation" class="level3">
+<h3 class="anchored" data-anchor-id="step-3-aggregation">Step 3: Aggregation</h3>
+<p>The Vanvitelli research unit defines the composite indicator by:</p>
 <ul>
-<li><p>📚 <strong>Bibliometric dimension</strong> (e.g., scientific productivity, impact, collaboration)</p></li>
-<li><p>🌐 <strong>Social and digital dimension</strong> (e.g., online attention, altmetric score)</p></li>
-<li><p><strong>💡</strong> <strong>Industrial impact &amp;</strong> <strong>Research innovation</strong> (e.g., patent production and technological domains)</p></li>
-<li><p>🧪 <strong>Clinical research activity</strong> (e.g., number, phase, and funding of clinical trials)</p></li>
-<li><p>💶 <strong>Funding and grants</strong> (e.g., grant volume, funding sources, success rates)</p></li>
+<li>Selecting and weighting the most informative metrics across all five dimensions</li>
+<li>Applying aggregation methods that preserve the multidimensional nature of the data</li>
+<li>Ensuring transparency and reproducibility of the scoring methodology</li>
 </ul>
-<p>Each of these dimensions is based on rigorously harmonized metadata from sources like OpenAlex, Dimensions, and Altmetric, and contributes to a transparent and reproducible performance synthesis.</p>
-<p>The R-daisy score is not publicly accessible: it is reserved for authorized stakeholders who submit a formal request (e.g., institutions, government agencies, or funding bodies). Access will be granted on a case-by-case basis.</p>
+<p>The result is a <strong>single composite score</strong> per AHSC that captures the breadth and depth of its research activity.</p>
+<hr>
+</section>
+</section>
+<section id="what-the-composite-indicator-enables" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-composite-indicator-enables">What the Composite Indicator Enables</h2>
+<p>Upon completion, the composite indicator provides a <strong>multidimensional map</strong> of Italy’s 51 public AHSCs, supporting:</p>
+<ul>
+<li><strong>Understanding trajectories</strong>: Tracking the evolution of research activity, identifying growth trends, differentials, and institutional specificities</li>
+<li><strong>Benchmarking</strong>: Comparing research performance across AHSCs with different governance models (fully integrated, affiliated, and research-focused)</li>
+<li><strong>Policy support</strong>: Enabling donors, funders, and policy-makers to target their funding and establish norms to strengthen AHSCs’ capacity (e.g., Piano Nazionale Esiti)</li>
+<li><strong>Strategic planning</strong>: Helping hospital and university managers calibrate research strategies and adopt best practices</li>
+</ul>
+<p>The database underlying the indicator is designed for <strong>annual updates</strong> and can be supplemented with data from other settings, supporting Machine Learning approaches and predictive insights.</p>
+<hr>
+</section>
+<section id="access-policy" class="level2">
+<h2 class="anchored" data-anchor-id="access-policy">Access Policy</h2>
+<p>The composite indicator score is <strong>not publicly accessible</strong>. It is reserved for authorized stakeholders who submit a formal request — such as institutions, government agencies, or funding bodies. Access is granted on a case-by-case basis to ensure responsible use of the performance assessments.</p>
+<p>For access requests, please contact the <a href="./team.html">research team</a>.</p>
 
 
 </section>
@@ -271,13 +350,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

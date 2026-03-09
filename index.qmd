@@ -10,11 +10,11 @@ page-layout: custom
 <!-- Right: title + description + button -->
 
 ::: {style="flex: 3; min-width: 300px;"}
-## ***The value of scientific production for patient care in Academic Health Science Centres***
+## ***The value of scientific production for patient care in Academic Health Science Centres (AHSC)***
 
 <p style="font-size: 1.1em; line-height: 1.6;">
 
-A national research project on **Academic Health Research Value (AHRV)** funded through the PRIN 2022 PNRR programme. This research investigates how scientific production in Italian Academic Health Science Centres contributes to patient care quality, outcomes, and healthcare performance.
+A national research project on **Academic Health Research Value (AHSC)** funded through the PRIN 2022 PNRR programme. This research investigates how scientific production in Italian Academic Health Science Centres contributes to patient care quality, outcomes, and healthcare performance.
 
 </p>
 

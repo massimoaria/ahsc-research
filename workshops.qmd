@@ -6,58 +6,57 @@ format: html
 
 ## 📑 Workshops
 
-Seminars and training sessions organized within the framework of the **AHRV** project. These events aim to promote knowledge sharing among the research units and with external stakeholders.
+Seminars and training sessions organized within the framework of the **AHSC** project. These events aim to promote knowledge sharing among the research units and with external stakeholders.
 
 ------------------------------------------------------------------------
 
 ### Final Workshop: The Value of Scientific Production for Patient Care in Academic Health Science Centres
 
-**Date:** February 27, 2026  
+**Date:** February 27, 2026\
 **Location:** Room C16 - Department of Economics and Statistics (DiSES), Monte Sant'Angelo University Campus, Via Cinthia No. 21, 80126 - Naples
 
-::: {.columns}
+:::: columns
 ::: {.column width="60%"}
 This final workshop examines the relationship between research performance and healthcare outcomes in Italian public Academic Health Science Centres. The event provides tools to evaluate whether academic research drives healthcare quality, patient choice, and case-mix complexity using bibliometric and scientometric methods.
 
-[Download Workshop Program (PDF)](Locandina_finalworkshop_PRINPNRR.pdf){target="_blank" .btn .btn-outline-primary}
+[Download Final Workshop Program (PDF)](www/locandina_workshop_feb2026.pdf){.btn .btn-outline-primary target="_blank"}
 :::
-
-:::
+::::
 
 <details>
+
 <summary>**View Full Agenda**</summary>
 
 **Schedule:**
 
-* **09:00 - 09:30** | Institutional Greetings
-* **09:30 - 10:00** | *Introduction: Corrado Cuccurullo (Principal Investigator)*
-* **10:00 - 10:30** | Understanding the Dimensions of AHCs - *Massimo Aria, Corrado Cuccurullo*
-* **10:30 - 11:00** | A Comprehensive Assessment of Scientific, Social, and Industrial Impact in Academic Health Centres - *Massimo Aria, Luca D'Aniello, Maria Spano*
-* **11:00 - 11:15** | Coffee Break
-* **11:15 - 11:45** | Grants, Patents, and Clinical Trials as Performance Indicators in Academic Health Centres: A Typological Comparison - *Carmela Iorio, Massimo Aria, Agostino Gnasso*
-* **11:45 - 12:15** | Assessing Academic Health Centres Through Online Reviews: A Sentiment-Based Approach - *Massimo Aria, Maria Spano, Luca D'Aniello, Agostino Gnasso*
-* **12:15 - 12:45** | Rhetorical Moves as Indicators of Disciplinary Communication Patterns in Health - *Walter Giordano*
-* **12:45** | Roundtable and Conclusions: Communication, Dissemination, and Stakeholder Engagement Strategies
+-   **09:00 - 09:30** \| Institutional Greetings
+-   **09:30 - 10:00** \| *Introduction: Corrado Cuccurullo (Principal Investigator)*
+-   **10:00 - 10:30** \| Understanding the Dimensions of AHCs - *Massimo Aria, Corrado Cuccurullo*
+-   **10:30 - 11:00** \| A Comprehensive Assessment of Scientific, Social, and Industrial Impact in Academic Health Centres - *Massimo Aria, Luca D'Aniello, Maria Spano*
+-   **11:00 - 11:15** \| Coffee Break
+-   **11:15 - 11:45** \| Grants, Patents, and Clinical Trials as Performance Indicators in Academic Health Centres: A Typological Comparison - *Carmela Iorio, Massimo Aria, Agostino Gnasso*
+-   **11:45 - 12:15** \| Assessing Academic Health Centres Through Online Reviews: A Sentiment-Based Approach - *Massimo Aria, Maria Spano, Luca D'Aniello, Agostino Gnasso*
+-   **12:15 - 12:45** \| Rhetorical Moves as Indicators of Disciplinary Communication Patterns in Health - *Walter Giordano*
+-   **12:45** \| Roundtable and Conclusions: Communication, Dissemination, and Stakeholder Engagement Strategies
 
 </details>
 
 ------------------------------------------------------------------------
 
-
-**Date:** May 28, 2025\
+**Date:** June 10, 2025\
 **Location:** Department of Economics and Statistics (DiSES), University of Naples Federico II
 
-This workshop marks a key milestone in the **AHRV** project, presenting the project website, data repository structure, and analytical framework. The event introduces the main performance indicators developed to evaluate Italian public Academic Health Science Centres across multiple dimensions: bibliometric impact, social and digital engagement, industrial innovation, clinical research activity, and funding capacity.
+This workshop marks a key milestone in the **AHSC** project, presenting the project website, data repository structure, and analytical framework. The event introduces the main performance indicators developed to evaluate Italian public Academic Health Science Centres across multiple dimensions: bibliometric impact, social and digital engagement, industrial innovation, clinical research activity, and funding capacity.
 
 The workshop provides an overview of the data collection strategy, the structure of the relational database, and the preliminary design of the interactive dashboard. It also discusses dissemination strategies and outreach activities to maximize the project's impact on research policy and decision-making.
 
-[View workshop program](www/locandinaWorkshop_PRIN_May2025.pdf){target="_blank"}
+[Download Middle Workshop Program (PDF)](www/locandina_workshop_june2025.pdf){.btn .btn-outline-primary target="_blank"}
 
 ## 
 
 ## 🤝 Team Meetings
 
-Internal coordination meetings held among members of the **AHRV** research team. These moments serve to align the progress of activities, plan next steps, and ensure coherence across units and work packages.
+Internal coordination meetings held among members of the **AHSC** research team. These moments serve to align the progress of activities, plan next steps, and ensure coherence across units and work packages.
 
 ------------------------------------------------------------------------
 
@@ -209,7 +208,7 @@ Internal coordination meetings held among members of the **AHRV** research team.
 **Main Topics:**
 
 -   Results from usability testing and focus group feedback
--   Final adjustments to **AHRV** and R-daisy tools
+-   Final adjustments to **AHSC** and R-daisy tools
 -   Preparation of project website and documentation
 -   Planning of final workshop with stakeholder roundtable
 -   Discussion on project sustainability and future developments

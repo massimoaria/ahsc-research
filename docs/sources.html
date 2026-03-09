@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.8.25">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>sources – AHRV</title>
+<title>Data Sources – AHSC</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -32,14 +32,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc539113232677d296c547e50173fa21.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,8 +98,10 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">AHRV</span>
+    <span class="navbar-title">AHSC</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -122,7 +125,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-metrics">    
         <li>
     <a class="dropdown-item" href="./sources.html">
- <span class="dropdown-text">Sources</span></a>
+ <span class="dropdown-text">Data Sources</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./performance.html">
@@ -130,7 +133,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./rdaisy.html">
- <span class="dropdown-text">R-daisy</span></a>
+ <span class="dropdown-text">Composite Indicator</span></a>
   </li>  
     </ul>
   </li>
@@ -193,102 +196,126 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#data-sources-and-collection-strategy" id="toc-data-sources-and-collection-strategy" class="nav-link active" data-scroll-target="#data-sources-and-collection-strategy">Data Sources and Collection Strategy</a></li>
-  <li><a href="#openalex" id="toc-openalex" class="nav-link" data-scroll-target="#openalex">📚 OpenAlex</a>
+  <li><a href="#openalex" id="toc-openalex" class="nav-link" data-scroll-target="#openalex">OpenAlex</a>
   <ul class="collapse">
-  <li><a href="#scientific-publications" id="toc-scientific-publications" class="nav-link" data-scroll-target="#scientific-publications">📄 Scientific Publications</a></li>
-  <li><a href="#concepts" id="toc-concepts" class="nav-link" data-scroll-target="#concepts">🧠 Concepts</a></li>
-  <li><a href="#authorships" id="toc-authorships" class="nav-link" data-scroll-target="#authorships">👤 Authorships</a></li>
+  <li><a href="#scientific-publications" id="toc-scientific-publications" class="nav-link" data-scroll-target="#scientific-publications">Scientific Publications</a></li>
+  <li><a href="#concepts-and-topics" id="toc-concepts-and-topics" class="nav-link" data-scroll-target="#concepts-and-topics">Concepts and Topics</a></li>
+  <li><a href="#authorships" id="toc-authorships" class="nav-link" data-scroll-target="#authorships">Authorships</a></li>
   </ul></li>
-  <li><a href="#dimensions" id="toc-dimensions" class="nav-link" data-scroll-target="#dimensions">🧬 Dimensions</a></li>
-  <li><a href="#altmetric" id="toc-altmetric" class="nav-link" data-scroll-target="#altmetric">🌍 Altmetric</a></li>
+  <li><a href="#dimensions" id="toc-dimensions" class="nav-link" data-scroll-target="#dimensions">Dimensions</a></li>
+  <li><a href="#pubmedmedline" id="toc-pubmedmedline" class="nav-link" data-scroll-target="#pubmedmedline">PubMed/MEDLINE</a></li>
+  <li><a href="#altmetric" id="toc-altmetric" class="nav-link" data-scroll-target="#altmetric">Altmetric</a></li>
+  <li><a href="#data-integration-and-quality-assurance" id="toc-data-integration-and-quality-assurance" class="nav-link" data-scroll-target="#data-integration-and-quality-assurance">Data Integration and Quality Assurance</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Data Sources</h1>
+</div>
 
 
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
 
 
 <section id="data-sources-and-collection-strategy" class="level2">
 <h2 class="anchored" data-anchor-id="data-sources-and-collection-strategy">Data Sources and Collection Strategy</h2>
-<p>The SciK-Health project relies on a set of high-quality, openly accessible data sources to map and evaluate the scientific activity and societal impact of Italian AHSCs.<br>
-To provide a comprehensive, multidimensional view of research productivity, funding, clinical trials, and social engagement, we selected the following key databases:</p>
+<p>The AHSC project builds a comprehensive scientometric database by integrating data from multiple high-quality sources, covering more than twenty years of scientific production (2000–present) of all <strong>51 Italian public Academic Health Science Centres</strong>.</p>
+<p>The data collection strategy follows the <em>Preferred Reporting Items for Systematic Reviews and Meta-Analyses</em> (PRISMA) guidelines, with rigorous procedures for cleaning, disambiguation, and normalization. Standardized identifiers — such as <strong>ROR</strong> (Research Organization Registry), <strong>GRID</strong> (Global Research Identifier Database), <strong>MAG</strong> (Microsoft Academic Graph), and <strong>DOI</strong> (Digital Object Identifier) — are used for institutional matching, record merging, and deduplication.</p>
+<p>The massive data retrieval is made possible by dedicated R packages co-designed by the research team:</p>
 <ul>
-<li><a href="https://openalex.org" target="_blank">OpenAlex</a></li>
-<li><a href="https://www.dimensions.ai" target="_blank">Dimensions</a></li>
-<li><a href="https://www.altmetric.com" target="_blank">Altmetric</a></li>
+<li><strong>openalexR</strong> — Gathering bibliographic records from OpenAlex using its DSL API</li>
+<li><strong>dimensionsR</strong> — Gathering bibliographic records from Digital Science Dimensions using DSL API</li>
+<li><strong>pubmedR</strong> — Gathering metadata about publications, grants, MeSH terms, and clinical trials from PubMed</li>
 </ul>
-<p>Data were retrieved through dedicated APIs and processed using custom routines to match institutional identities and ensure accurate attribution of scientific output to each AHSC.</p>
+<p>All source codes are open-source and freely available on <a href="https://github.com/massimoaria" target="_blank">GitHub</a>.</p>
 <hr>
 </section>
 <section id="openalex" class="level2">
-<h2 class="anchored" data-anchor-id="openalex">📚 OpenAlex</h2>
-<p>OpenAlex serves as our primary bibliographic data source. It is an open, freely accessible platform that offers a wide-ranging collection of scientific publications, author metadata, institutional affiliations, and citation relationships.</p>
-<p>Unlike proprietary alternatives such as Web of Science or Scopus, OpenAlex ensures broader inclusion—particularly of smaller or underrepresented institutions—and enables full integration with open-source analysis workflows.</p>
-<p>For this project, we extracted publication-level data from OpenAlex via its API, using <strong>institutional affiliations</strong> as the main search criterion.<br>
-To improve the accuracy and completeness of institutional matching, we relied on the <strong>Research Organization Registry (ROR)</strong>, a global and community-led system for identifying research institutions. This allowed us to account for official names, common abbreviations, and alternative spellings of AHSCs.</p>
-<hr>
+<h2 class="anchored" data-anchor-id="openalex">OpenAlex</h2>
+<p><a href="https://openalex.org" target="_blank">OpenAlex</a> serves as the <strong>primary bibliographic data source</strong>. It is an open, freely accessible platform covering more than 225 million publications, offering wide-ranging metadata on scientific articles, author profiles, institutional affiliations, and citation relationships.</p>
+<p>Unlike proprietary alternatives such as Web of Science or Scopus, OpenAlex ensures broader inclusion — particularly of smaller or underrepresented institutions — and enables full integration with open-source analysis workflows.</p>
+<p>Publications were retrieved via the OpenAlex API using <strong>institutional affiliations</strong> as the main search criterion. To improve matching accuracy, we relied on the <strong>Research Organization Registry (ROR)</strong>, a global community-led system for identifying research institutions, which allowed us to account for official names, abbreviations, and alternative spellings of each AHSC.</p>
 <section id="scientific-publications" class="level3">
-<h3 class="anchored" data-anchor-id="scientific-publications">📄 Scientific Publications</h3>
-<p>All scientific publications associated with Italian public AHSCs were retrieved from OpenAlex.</p>
-<p>To ensure data consistency and comparability across institutions and time, we applied the following <strong>inclusion and exclusion criteria</strong>:</p>
+<h3 class="anchored" data-anchor-id="scientific-publications">Scientific Publications</h3>
+<p>All scientific publications associated with Italian public AHSCs were retrieved applying the following <strong>inclusion and exclusion criteria</strong>:</p>
 <ul>
-<li><strong>Document Type</strong>: Only articles were selected. Other formats—such as book chapters, conference proceedings, and editorials—were excluded due to their lower citation visibility and limited standardization.</li>
+<li><strong>Document type</strong>: Only peer-reviewed articles were selected. Other formats — such as book chapters, conference proceedings, and editorials — were excluded due to their lower citation visibility and limited standardization.</li>
+<li><strong>Timeframe</strong>: Articles published from 2000 to 2024.</li>
+<li><strong>Language</strong>: Only articles written in English, to ensure internationally visible and comparable research output.</li>
 </ul>
-<!-- -->
-<ul>
-<li><strong>Timeframe</strong>: Articles published from 2000 to 2024 were considered.<br>
-</li>
-<li><strong>Language</strong>: Articles written in English were included, to ensure coverage of internationally visible and standardized research output.</li>
-</ul>
-<p>This filtering strategy was designed to focus the analysis on high-quality, peer-reviewed research.</p>
-<hr>
 </section>
-<section id="concepts" class="level3">
-<h3 class="anchored" data-anchor-id="concepts">🧠 Concepts</h3>
-<p>OpenAlex provides a rich classification system for the <strong>scientific content</strong> of each publication through a set of hierarchical entities known as <strong>Concepts</strong>. These are semantically defined research topics assigned automatically to each article based on content analysis and citation patterns.</p>
-<p>For the SciK-Health project, we extracted all Concepts associated with each publication authored by AHSCs. This allowed us to reconstruct the <strong>cognitive structure</strong> of each institution’s research activity, and to classify their scientific output by discipline, specialization, and thematic evolution.</p>
-<p>Each Concept was archived with its unique identifier, name, and relevance score. This facilitates advanced analyses such as clustering, thematic mapping, and comparative profiling across AHSCs.</p>
-<hr>
+<section id="concepts-and-topics" class="level3">
+<h3 class="anchored" data-anchor-id="concepts-and-topics">Concepts and Topics</h3>
+<p>OpenAlex provides a rich classification system for the <strong>scientific content</strong> of each publication through hierarchical entities known as <strong>Concepts</strong> — semantically defined research topics assigned automatically based on content analysis and citation patterns.</p>
+<p>For each publication, all associated Concepts were extracted with their unique identifier, name, and relevance score. This enables reconstruction of the <strong>cognitive structure</strong> of each institution’s research activity, supporting analyses such as thematic clustering, science mapping, and comparative profiling across AHSCs.</p>
 </section>
 <section id="authorships" class="level3">
-<h3 class="anchored" data-anchor-id="authorships">👤 Authorships</h3>
-<p>For each article, the full authorship information was extracted and archived from OpenAlex.</p>
-<p>This includes, for every author, several information, such as: - <strong>Full name and position in the author list</strong> - <strong>Corresponding author status</strong> - <strong>OpenAlex unique author ID</strong> - <strong>Affiliation at the time of publication</strong></p>
-<p>The availability of the <strong>affiliation author ID</strong> (when present) enabled us to enrich each author record with additional layers of information. Specifically, for each publication, we identified: - whether an author was <strong>internal</strong> to the AHSC under analysis (based on institutional affiliation at the time); - whether the internal author was also listed as <strong>first</strong>, <strong>last</strong>, or <strong>corresponding</strong> author.</p>
-<p>This information was crucial for measuring the strategic contribution of internal researchers to scientific production, and for evaluating leadership roles in collaborative research.</p>
+<h3 class="anchored" data-anchor-id="authorships">Authorships</h3>
+<p>For each article, complete authorship information was extracted, including:</p>
+<ul>
+<li>Full name and position in the author list</li>
+<li>Corresponding author status</li>
+<li>OpenAlex unique author ID</li>
+<li>Affiliation at the time of publication</li>
+</ul>
+<p>Using the affiliation author ID, we enriched each record to identify whether an author was <strong>internal</strong> to the AHSC under analysis, and whether they held a <strong>leadership role</strong> (first, last, or corresponding author). This information is critical for measuring the strategic contribution of internal researchers to scientific production.</p>
 <hr>
 </section>
 </section>
 <section id="dimensions" class="level2">
-<h2 class="anchored" data-anchor-id="dimensions">🧬 Dimensions</h2>
-<p>To complement the bibliometric coverage offered by OpenAlex, the SciK-Health project also integrates data from <strong>Dimensions</strong>, a multidisciplinary platform that aggregates a broad range of research outputs and metadata.</p>
-<p>Dimensions is particularly valuable for filling gaps related to:</p>
+<h2 class="anchored" data-anchor-id="dimensions">Dimensions</h2>
+<p><a href="https://www.dimensions.ai" target="_blank">Dimensions</a> is a multidisciplinary platform that goes beyond the standard publication-citation ecosystem by aggregating a broad range of research outputs. It is particularly valuable for capturing:</p>
 <ul>
-<li><strong>Clinical trials</strong></li>
-<li><strong>Research grants</strong></li>
-<li><strong>Datasets</strong></li>
-<li><strong>Patents</strong></li>
+<li><strong>Clinical trials</strong> — studies aimed at evaluating medical, surgical, or behavioral interventions</li>
+<li><strong>Research grants</strong> — awarded competitive funding from national and international sources</li>
+<li><strong>Patents</strong> — indicators of knowledge transfer and technological innovation</li>
+<li><strong>Datasets</strong> — research data outputs linked to publications</li>
 </ul>
-<p>By supplementing missing metadata on these components, Dimensions enables a <strong>holistic assessment</strong> of the role of AHSCs in the scientific ecosystem.</p>
-<p>This integration allows us to expand the evaluation beyond scientific publications and citations, capturing a broader spectrum of institutional impact—including <strong>funding success</strong>, <strong>technological innovation</strong>, and <strong>translational research potential</strong>.<br>
-In this way, we highlight not only the academic contributions of AHSCs, but also their operational relevance within the healthcare system. Only datasets, grants, patents, and clinical trials were extracted. Publications were excluded because they were more comprehensively covered by OpenAlex, while policy documents were omitted because of their limited availability for the AHSCs analyzed.</p>
+<p>By integrating Dimensions data, we expand the evaluation beyond publications and citations, capturing a broader spectrum of institutional impact — including <strong>funding success</strong>, <strong>technological innovation</strong>, and <strong>translational research potential</strong>.</p>
+<p>Publications were excluded from the Dimensions extraction as they were more comprehensively covered by OpenAlex. Policy documents were omitted due to limited availability for the AHSCs analyzed.</p>
+<hr>
+</section>
+<section id="pubmedmedline" class="level2">
+<h2 class="anchored" data-anchor-id="pubmedmedline">PubMed/MEDLINE</h2>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank">PubMed/MEDLINE</a> is the free and most widely used database in the field of <strong>medicine and life sciences</strong>. A distinctive feature of PubMed is <strong>Medical Subject Headings (MeSH)</strong>, a controlled vocabulary of biomedical terms maintained by the National Library of Medicine.</p>
+<p>Each article is indexed manually by MEDLINE experts with 10–15 MeSH terms, drawn from a dictionary of over 30,000 terms organized into 16 main categories. MeSH terms provide standardized subject classification that complements the broader concept tagging from OpenAlex, enabling precise thematic analyses of AHSCs’ clinical and biomedical research.</p>
 <hr>
 </section>
 <section id="altmetric" class="level2">
-<h2 class="anchored" data-anchor-id="altmetric">🌍 Altmetric</h2>
-<p>To capture the <strong>social and digital impact</strong> of scientific research, the SciK-Health project incorporates data from <strong>Altmetric</strong>, a platform that tracks and quantifies the online attention received by scholarly publications.</p>
-<p>Altmetric monitors mentions of scientific outputs across a wide array of sources, including:</p>
+<h2 class="anchored" data-anchor-id="altmetric">Altmetric</h2>
+<p><a href="https://www.altmetric.com" target="_blank">Altmetric</a> tracks and quantifies the <strong>online attention</strong> received by scholarly publications, capturing a complementary perspective on research impact beyond academic citations.</p>
+<p>Altmetric monitors mentions across a wide array of sources:</p>
 <ul>
 <li><strong>Social media platforms</strong> (e.g., Twitter/X, Facebook)</li>
-<li><strong>News outlets</strong></li>
-<li><strong>Blogs</strong></li>
+<li><strong>News outlets</strong> and <strong>blogs</strong></li>
 <li><strong>Policy documents</strong></li>
 <li><strong>Wikipedia</strong></li>
 </ul>
-<p>Using the DOIs of AHSC-affiliated publications retrieved from OpenAlex, we accessed Altmetric’s API to collect both <strong>altmetric scores</strong> and detailed <strong>engagement data</strong>. This allowed us to quantify public and institutional attention received by each research output beyond academic citations.</p>
-<p>The inclusion of Altmetric data enables an <strong>alternative perspective</strong> on research impact—highlighting visibility, outreach, and public engagement—as a complement to traditional bibliometric indicators.</p>
+<p>Using the DOIs of AHSC-affiliated publications, we accessed Altmetric’s API to collect both <strong>Altmetric Attention Scores</strong> and detailed <strong>engagement data</strong>. This enables us to quantify public and institutional attention, highlighting the <strong>societal resonance</strong> and outreach of AHSC research beyond the academic community.</p>
+<hr>
+</section>
+<section id="data-integration-and-quality-assurance" class="level2">
+<h2 class="anchored" data-anchor-id="data-integration-and-quality-assurance">Data Integration and Quality Assurance</h2>
+<p>The merging process operates at two levels:</p>
+<ul>
+<li><strong>Macro-level</strong>: Standardized identifiers (ROR, GRID) assigned to each affiliation are used as primary merging keys. When identifiers are unavailable, normalized metadata such as institution full names serve as fallback keys.</li>
+<li><strong>Micro-level</strong>: Record-level identifiers such as DOI or USPTO patent numbers are used. When unavailable, normalized metadata (e.g., titles and authors’ lists) support the joining phase.</li>
+</ul>
+<p>Duplicate publications are removed by cross-referencing identifiers and item titles through a dedicated ad-hoc algorithm developed in R. The final output is an <strong>integrated, cleaned, and normalized scientometric database</strong> covering all dimensions of research output for Italian AHSCs.</p>
 
 
 </section>
@@ -345,13 +372,14 @@ In this way, we highlight not only the academic contributions of AHSCs, but also
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
